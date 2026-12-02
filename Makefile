@@ -8,7 +8,7 @@ export DATABASE_URL
 up:
 	docker compose up -d --wait
 
-# stop Postgres
+# stop Postgres (the data stays in its volume)
 down:
 	docker compose down
 
